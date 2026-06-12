@@ -1,0 +1,9 @@
+panda3d-complexpbr
+types-panda3d
+panda3d-blend2bam
+panda3d-imgui
+numpy  # required by panda3d-imgui
+
+--pre
+--extra-index-url https://archive.panda3d.org/ panda3d
+panda3d == 1.11.0.dev4050

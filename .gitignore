@@ -1,0 +1,12 @@
+.idea
+*.py[cod]
+.venv
+__pycache__
+*.blend1
+*.blend2
+*.bin
+*.gltf
+*.glb
+ibl_*
+min_*
+imgui.ini
